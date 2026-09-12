@@ -1,0 +1,1 @@
+https://deepnote.com/auth/magic-link?magic_link_token=6c983595-8b4c-42ae-b724-ac69d66ffd35&redirect_to=https%3A%2F%2Fdeepnote.com%2Fworkspace&source=landing-page
